@@ -1,7 +1,7 @@
 Version 0.1
 
 Authors:
-* Michael Wolf 
+* Michael Wolf - https://github.com/lightwolf
 * David Ballesteros 
 * James Willmot
 * Luke Whitehorn 
