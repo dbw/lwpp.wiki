@@ -10,7 +10,7 @@ Version 0.1
 
 LightWrap++ (or lwpp for short) is a C++ wrapper for the SDK of the LightWave 3D by Newtek. 
 lwpp was designed with the following goals in mind:
-Complete com* pliance with C++ concepts
+* Compliance with C++ concepts
 * Easy of use
 * The ability to quickly start writing a plugin, only adding code as needed
 * Use of the STL where appropriated (currently mostly strings and the odd vector/map)
