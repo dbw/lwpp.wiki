@@ -1,6 +1,6 @@
 The following parts of the LW SDK have been wrapped so far:
 
-# Classes
+## Classes
 * AnimLoaderHandler
 * AnimSaverHandler
 * CameraHandler
@@ -22,8 +22,8 @@ The following parts of the LW SDK have been wrapped so far:
 * ShaderHandler
 * VolumetricHandler
 
-# Globals
-## Shared
+## Globals
+### Shared
 * Camera Info 
 * Global Memory 
 * Item Info 
@@ -36,11 +36,11 @@ The following parts of the LW SDK have been wrapped so far:
 * Camera Info 
 * Global Memory 
 * Timer 
-## Modeler only
+### Modeler only
 * Dynamic Monitor 
 * Font List 
 * State Query
-## Layout only
+### Layout only
 * Animation Envelopes 
 * Channel Info 
 * Color Picker 
@@ -70,9 +70,10 @@ The following parts of the LW SDK have been wrapped so far:
 * Variant Parameters 
 * XPanels
 
+***
 The following parts still need to be wrapped:
 
-# Classes
+## Classes
 * AnimSaverHandler
 * AnimUV
 * ColorPicker
@@ -91,9 +92,9 @@ The following parts still need to be wrapped:
 * PolygonHandler
 * SceneConverter
 
-# Globals
+## Globals
 
-## Shared
+### Shared
 * Backdrop Info 
 * Bone Info 
 * Comp Info 
@@ -109,11 +110,11 @@ The following parts still need to be wrapped:
 * Volume Evaluation 
 * List Info 
 * Item Instancing
-## Modeler only
+### Modeler only
 * Dynamic Monitor 
 * Font List 
 * State Query
-## Layout only
+### Layout only
 * Color Picker 
 * Context Menu Services 
 * Dynamic Conversion 
